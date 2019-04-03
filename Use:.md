@@ -1,4 +1,4 @@
-# Welcome to the Raven-Storm wiki!
+<!--# Welcome to the Raven-Storm wiki!
 
 ### Raven-Storm is an really easy dos tool.
 
@@ -45,4 +45,25 @@ of IP:
 of website:
 > get port w
 
-To quit type exit!
+To quit type exit!-->
+```
+    help        = This help message
+    set port    = Set the port (set port) (=Default 80)
+    set threads = Set the number of threads (set threads) (=Default 8)
+    set ip      = Set the ip (set ip)
+    set message = Set message (set message)(=Default hello its me)
+    set mode h  = Set mode to Hadcore to exit mode,change message.
+    set web     = Set ip of website (set web).
+    set r       = Repeat text.
+    set sleep   = Set waiting time between sends in Seconds. (= Default 0)
+    get port i  = Get port of ip (get port i)
+    get port w  = Get port of web (get port w).
+    stress     = stress-testing mode
+    st wait    = Time between stress tests.
+    run         = To run
+    outtxt      = Output text enable/disable (=enable)
+    update      = Update script
+    quit        = Quit ; Exit
+
+    To stop running attack >>> [Crtl + z]
+```
