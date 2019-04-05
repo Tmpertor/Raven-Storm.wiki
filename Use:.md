@@ -47,23 +47,38 @@ of website:
 
 To quit type exit!-->
 ```
-    help        = This help message
-    set port    = Set the port (set port) (=Default 80)
-    set threads = Set the number of threads (set threads) (=Default 8)
-    set ip      = Set the ip (set ip)
-    set message = Set message (set message)(=Default hello its me)
-    set mode h  = Set mode to Hadcore to exit mode,change message.
-    set web     = Set ip of website (set web).
-    set r       = Repeat text.
-    set sleep   = Set waiting time between sends in Seconds. (= Default 0)
-    get port i  = Get port of ip (get port i)
-    get port w  = Get port of web (get port w).
-    stress     = stress-testing mode
-    st wait    = Time between stress tests.
-    run         = To run
-    outtxt      = Output text enable/disable (=enable)
-    update      = Update script
-    quit        = Quit ; Exit
+    Main Commands:
+        help        = This help message
+        set port    = Set the port
+        set threads = Set the number of threads
+        set ip      = Set the ip
+        set web     = Set ip of website.
+        set sleep   = Set waiting time between sends.                              outtxt      = Output text enable/disable
+        run         = To run                                                       update      = Update script
+        quit        = Quit ; Exit
+
+    Set Send-text:
+        set message = Set message (set message)(=Default hello its me)
+        set mode h  = Set mode to Hadcore to exit mode,change message.
+        set r       = Repeat text.
+        set mb = Send choosen amount of mb to server.
+
+    Port Scan:
+        get port i  = Get port of ip (get port i)
+        get port w  = Get port of web (get port w).
+
+    Stress Testing:
+        stress     = stress-testing mode
+        st wait    = Time between stress tests.
+
+    Automation:
+        auto start = Time after Attack should start.
+        auto step = Time between next thread to activate.
+        auto stop = Time after attack should stop.
+
+    Use it faster:
+        python2 dos.pyc {ip} {port} {threads}
+
 
     To stop running attack >>> [Crtl + z]
 ```
