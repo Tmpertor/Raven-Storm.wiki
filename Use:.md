@@ -52,7 +52,9 @@ To quit type exit!-->
         set port    = Set the port
         set threads = Set the number of threads
         set ip      = Set the ip
+        set listip  = Set multiple targets.
         set web     = Set ip of website.
+        set listweb = Set multiple web targets.
         set sleep   = Set waiting time between sends.                              outtxt      = Output text enable/disable
         run         = To run                                                       update      = Update script
         quit        = Quit ; Exit
