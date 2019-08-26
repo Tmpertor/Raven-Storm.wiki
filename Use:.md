@@ -77,6 +77,14 @@ To quit type exit!-->
         auto start = Time after Attack should start.
         auto step = Time between next thread to activate.
         auto stop = Time after attack should stop.
+DDos - Server(Alpha):
+      server start   = Start a server for clients, to make your attack stronger.
+      client connect = Connect your client, to the host server.
+      server ip      = Set ip of device hosting redis.
+      server port    = Set port of device hosting redis. (Should be already set.)
+      server rec     = Reconnect/Connect to all clients.
+      First start redis, then create host server.
+      The server needs first to send as much commands as clients.
 
     Use it faster:
         python2 dos.pyc {ip} {port} {threads}
