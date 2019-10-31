@@ -1,2 +1,2 @@
-Version:2.3
-Info:Added ddos function.:Info
+Version:2.4
+Info:Added lots of function.:Info
