@@ -1,2 +1,2 @@
-Version:2.5
-Info:Bugfixes.:Info
+Version:2.6
+Info:Ping of Death.:Info
