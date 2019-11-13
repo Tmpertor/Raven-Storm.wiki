@@ -3,3 +3,6 @@ Well, try reducing the pod size or in case you use the POD attack without sudo/r
 
 ## Why does the POD attack does not work?
 Try running it using sudo: `sudo python2 rs.py` or use a higher thread count(cpu warning).
+
+## Why does Raven-Storm reply with could not connect to target?
+Check if the port matches otherwise try using pod.
