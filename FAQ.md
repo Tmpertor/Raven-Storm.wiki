@@ -6,3 +6,6 @@ Try running it using sudo: `sudo python2 rs.py` or use a higher thread count(cpu
 
 ## Why does Raven-Storm reply with could not connect to target?
 Check if the port matches otherwise try using pod.
+
+## Something is missing(FAQ)?
+Feel free to open an issue. ^^
