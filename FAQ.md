@@ -10,7 +10,7 @@ Check if the port matches otherwise try using pod.
 ## Pod returns an error, why?
 There are still bugs, because of the script itself or because of os differences.
 
-Feel free to open an issue in this case or set the intervall and the auto stop to 0.
+In this case, feel free to open an issue or set the intervall and the auto stop to 0.
 
 ## Something is missing(FAQ)?
 Feel free to open an issue. ^^
