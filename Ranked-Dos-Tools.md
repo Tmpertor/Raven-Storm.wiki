@@ -8,7 +8,7 @@ Those tools can be potentially stronger using other settings.
 
 I do not think there is a strongest tool.
 
-My measurements do not show exact data, this is what I measured.
+My measurements do not show exact data, this is what I measured, results can also differ in case of differences in the amount of free storage.
 
 I bet every tool is probably stronger.
 
