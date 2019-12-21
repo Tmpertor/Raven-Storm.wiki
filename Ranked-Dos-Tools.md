@@ -11,3 +11,7 @@ I do not think there is a strongest tool.
 My measurements do not show exact data, this is what I measured.
 
 I bet every tool is probably stronger.
+
+
+
+I will test other dos script in future.
