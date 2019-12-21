@@ -1,0 +1,9 @@
+These are the tools I tested and measured:
+1. Raven-Storm: 426 KB/s.
+2. Xerxes: 184 KB/s.
+
+These tools were measured by the same method, with all their standard settings.
+
+Those tools can be potentially stronger using other settings.
+
+I do not think there is a strongest tool.
