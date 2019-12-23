@@ -4,3 +4,4 @@ The next update 2.8 will include:
 - [ ] Load by config file update.
 - [x] Run pod using arguments > fast run.
 - [ ] Update documentation add unmentioned features.
+- [ ] Up/Down/Ping Speed Test.
