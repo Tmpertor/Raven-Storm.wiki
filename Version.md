@@ -1,2 +1,2 @@
-Version:2.7
-Info:Bug fix. + 2 new features.:Info
+Version:2.8
+Info:Happy new year, lots of new improvements and features.:Info
