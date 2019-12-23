@@ -1,5 +1,6 @@
 The next update 2.8 will include:
 - [ ] Ping/Request speed meter.
-- [ ] Nmap is not essential anymore.
+- [x] Nmap is not essential anymore.
 - [ ] Load by config file update.
-- [ ] Run pod using arguments > fast run.
+- [x] Run pod using arguments > fast run.
+- [ ] Update documentation add unmentioned features.
